@@ -14,4 +14,4 @@
 * x_tests--->测试
 * x_z_other--->语言其他有用学习
 * y_serde_serde_json--->第三方库serde,serde_json学习
-* y_tauri--->Tauri 2 + React + TypeScript + Vite桌面应用入门(独立项目)
+* [y_gpui_base](y_gpui_base/README.md)--->GPUI 桌面应用基础(独立项目)
