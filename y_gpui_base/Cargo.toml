@@ -2,7 +2,7 @@
 name = "y_gpui_base"
 version = "0.1.0"
 edition = "2024"
-default-run = "y_gpui_base" # 直接执行cargo run时仍然打开src/main.rs中的计数器
+default-run = "y_gpui_base"
 
 [workspace]
 members = ["crates/heavy"]
@@ -11,7 +11,6 @@ members = ["crates/heavy"]
 gpui = "0.3"
 gpui_platform = { version = "0.3", features = ["font-kit", "wayland", "x11"] }
 
-# 只有质数示例需要这个本地库
 [dev-dependencies]
 heavy = { path = "crates/heavy" }
 
