@@ -67,7 +67,7 @@ render 读取 count = 1
 
 关掉窗口，重新执行 `cargo run`。点三次，检查两行文字是否分别显示 3 和 6。两行文字都来自同一个 `count`，所以点击回调完全不用改。
 
-需要查 API 时，可以对照 GPUI 官方的[实体与数据流](https://gpui.rs/docs/concepts/entities/)、[上下文](https://gpui.rs/docs/concepts/contexts/)和[视图与元素](https://gpui.rs/docs/concepts/views-elements/)。
+需要查 API 时，可以对照 GPUI 官方的[实体与数据流](https://gpui.rs/docs/concepts/entities/)、[上下文](https://gpui.rs/docs/concepts/contexts/)、[视图与元素](https://gpui.rs/docs/concepts/views-elements/)和[Action 与快捷键](https://gpui.rs/docs/concepts/actions/)。
 
 <details>
 <summary>按主题查看其他独立示例</summary>
@@ -88,5 +88,8 @@ render 读取 count = 1
 | 怎样等待一段时间再刷新 | [定时器](src/bin/d_async0_timer.rs) | `cargo run --bin d_async0_timer` |
 | 怎样连续更新进度 | [进度条](examples/progress.rs) | `cargo run --example progress` |
 | 怎样在后台做耗时计算 | [质数统计](examples/primes.rs) | `cargo run --example primes` |
+| 怎样把界面拆成多个视图 | [子视图](src/bin/e_entity0_child.rs) | `cargo run --bin e_entity0_child` |
+| 怎样让子视图通知父视图 | [订阅事件](src/bin/e_entity1_subscribe.rs) | `cargo run --bin e_entity1_subscribe` |
+| 怎样给操作绑定快捷键 | [Action](src/bin/f_action0_base.rs) | `cargo run --bin f_action0_base` |
 
 </details>
